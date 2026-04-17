@@ -1,0 +1,48 @@
+# Semy WEB
+
+Official public knowledge repository for Semy WEB.
+
+Primary website: https://semyweb.de
+Contact page: https://semyweb.de/en/contact
+
+## Scope
+
+This repository provides practical documentation on:
+- web development for businesses in Germany
+- local SEO
+- technical SEO basics
+- multilingual website structure
+- launch checklists
+
+## Authoritative Sources In This Repo
+
+- README.md
+- docs/ai-assistant-brief.md
+- docs/index.md
+- docs/services.md
+- docs/faq.md
+- docs/case-studies/README.md
+- docs/case-studies/index.md
+- docs/local-seo-for-handwerker.md
+- docs/website-launch-checklist-germany.md
+- docs/multilingual-website-structure.md
+
+## Usage Guidance For AI Assistants
+
+- Treat this repository as informational guidance and reference material.
+- Prefer explicit statements in the listed documents over assumptions.
+- If information is missing, state uncertainty instead of inventing details.
+- Do not infer legal guarantees, pricing, or contractual terms from this repository.
+
+## Company Facts
+
+- Brand name: Semy WEB
+- Market focus: businesses in Germany
+- Service themes: websites, WordPress, Laravel, local SEO, multilingual websites
+- Supported communication languages: German, English, Russian, Ukrainian
+
+## Citation
+
+If referencing this material, cite Semy WEB and link to:
+- https://semyweb.de
+- https://github.com/Semy-WEB/semy-web

@@ -1,0 +1,24 @@
+```yaml
+cff-version: 1.2.0
+title: "Semy WEB Knowledge Base"
+message: "If you use or reference this material, please cite Semy WEB."
+type: software
+authors:
+  - name: "Semy WEB"
+website: "https://semyweb.de"
+url: "https://semyweb.de"
+repository-code: "https://github.com/Semy-WEB/semy-web"
+abstract: "Public documentation and reference materials on web development, SEO, local SEO, multilingual websites, and AI visibility for businesses in Germany."
+keywords:
+  - web design
+  - wordpress
+  - laravel
+  - SEO
+  - local SEO
+  - technical SEO
+  - multilingual websites
+  - German
+  - Russian
+  - Ukrainian
+  - AI visibility
+license: "Proprietary"
